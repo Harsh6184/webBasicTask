@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Colorful Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Registration Form 🎉</h2>
+
+        <form>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password" required minlength="6">
+
+            <label>Date of Birth:</label>
+            <input type="date" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="10 digit number" pattern="[0-9]{10}" required>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" required> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+
+            <label>Address:</label>
+            <textarea rows="3"></textarea>
+
+            <label>Country:</label>
+            <select required>
+                <option value="">--Select Country--</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+            </select>
+
+            <label>Upload Profile Picture:</label>
+            <input type="file">
+
+            <br>
+            <input type="checkbox" required> I agree to Terms & Conditions
+            <br><br>
+
+            <button type="submit">Register 🚀</button>
+            <button type="reset">Clear ❌</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
